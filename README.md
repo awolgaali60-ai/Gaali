@@ -1,0 +1,2 @@
+# Gaali
+Wastpa
